@@ -90,3 +90,8 @@ You might also want to check out the following related projects:
   - [A2600 Nano](https://github.com/MiSTle-Dev/A2600Nano) HDL implementation of the Atari 2600 game console
   - [NanoApple2](https://github.com/MiSTle-Dev/NanoApple2) HDL implementation of the Apple IIe home computer
   - [C16Nano](https://github.com/MiSTle-Dev/C16Nano) HDL implementationm of the Commodore C16 Plus/4 home computer
+
+
+Support Jon’s work on this fork
+
+[![Support JonOverDoesIt on Ko-fi](https://img.shields.io/badge/Support%20JonOverDoesIt-Ko--fi-FF5E5B?logo=kofi&logoColor=white)](https://ko-fi.com/jonoverdoesit)
